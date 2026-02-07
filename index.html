@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Coronary CT Contrast Explanation — 放射線技師用 英日音声ガイド</title>
+  <style>
+    :root{--bg:#f7f9fc;--card:#ffffff;--accent:#0b6efd;--muted:#6b7280;--danger:#c92a2a}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:var(--bg);color:#0b1220;margin:0;padding:24px}
+    .container{max-width:900px;margin:0 auto}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+    h1{font-size:1.15rem;margin:0}
+    .controls{display:flex;gap:8px;align-items:center}
+    button{background:var(--accent);color:#fff;border:0;padding:8px 12px;border-radius:6px;cursor:pointer;font-weight:600}
+    button.secondary{background:#e6eefc;color:var(--accent);font-weight:600}
+    .card{background:var(--card);padding:16px;border-radius:10px;box-shadow:0 1px 2px rgba(2,6,23,0.06);margin-bottom:14px}
+    .row{display:flex;gap:12px;align-items:flex-start}
+    .col{flex:1}
+    .lang{font-size:0.95rem;line-height:1.6}
+    .label{font-weight:700;color:var(--muted);font-size:0.85rem;margin-bottom:6px;display:block}
+    ul{margin:8px 0 0 20px}
+    .note{font-size:0.9rem;color:var(--muted);margin-top:8px}
+    .alert{color:var(--danger);font-weight:700}
+    .sensation-table{display:flex;gap:8px;margin-top:8px}
+    .sensation{flex:1;padding:10px;border-radius:8px;background:#fbfdff;border:1px solid #e6f0ff}
+    footer{font-size:0.85rem;color:var(--muted);margin-top:18px}
+    .audio-row{display:flex;gap:8px;align-items:center;margin-top:8px}
+    .audio-placeholder{background:#f1f5f9;border-radius:6px;padding:8px;color:var(--muted);font-size:0.9rem}
+    @media (max-width:720px){.row{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Coronary CT Contrast Explanation — 冠動脈造影CT 造影剤説明ガイド</h1>
+      <div class="controls">
+        <button id="toggleJP" class="secondary">日本語表示 切替</button>
+        <button id="printBtn">印刷</button>
+      </div>
+    </header>
+
+    <section class="card" aria-labelledby="intro-heading">
+      <h3 id="intro-heading">Purpose and Speaker — 目的と話者</h3>
+      <p class="lang">
+        <strong>English (for patient):</strong>
+        <span id="eng-intro">Hello, I am the radiologic technologist who will perform your CT today. I will explain the contrast agent and connect the tubing to your IV line.</span>
+      </p>
+      <p class="lang jp" style="display:none">
+        <strong>日本語（患者向け）:</strong>
+        <span id="jp-intro">こんにちは。本日CT検査を担当する放射線技師です。これから造影剤について説明し、点滴ラインにチューブを接続します。</span>
+      </p>
+
+      <div class="audio-row">
+        <div class="audio-placeholder" data-audio="intro_en.mp3">Audio: English (not yet added)</div>
+        <div class="audio-placeholder jp" style="display:none" data-audio="intro_jp.mp3">音声: 日本語（未追加）</div>
+      </div>
+    </section>
+
+    <hr />
+
+    <section class="card" aria-labelledby="what-is-contrast">
+      <h3 id="what-is-contrast">What the Contrast Is and Why We Use It — 造影剤とは／目的</h3>
+
+      <div class="row">
+        <div class="col">
+          <span class="label">Script (technologist to patient) — 放射線技師の説明文</span>
+          <p class="lang">
+            <strong>English:</strong>
+            We will use an iodine-based contrast agent during this coronary CT. The contrast helps the doctor see your blood vessels and the coronary arteries more clearly on the images.
+          </p>
+          <p class="lang jp" style="display:none">
+            <strong>日本語:</strong>
+            これからヨード造影剤を使用します。造影剤は血管や冠動脈を画像上でよりはっきり見えるようにするために使います。
+          </p>
+        </div>
+      </div>
+
+      <div class="note">
+        <strong>Key points to mention:</strong> purpose, short duration of injection, and that the radiologist will review images afterward.
+      </div>
+    </section>
+
+    <hr />
+
+    <section class="card" aria-labelledby="tubing-connection">
+      <h3 id="tubing-connection">Connecting the Tubing to the IV Line — チューブ接続の説明</h3>
+
+      <div class="row">
+        <div class="col">
+          <span class="label">Script (step-by-step) — 手順説明</span>
+          <ol class="lang">
+            <li><strong>English:</strong> I will attach a sterile tubing set to your existing IV line. I will check the IV site for any swelling or pain before connecting.</li>
+            <li class="jp" style="display:none"><strong>日本語:</strong> 既に入っている点滴ラインに滅菌済みのチューブを接続します。接続前に点滴部位の腫れや痛みがないか確認します。</li>
+            <li class="lang"><strong>English:</strong> The tubing will be connected to the injector that delivers the contrast automatically.</li>
+            <li class="jp" style="display:none"><strong>日本語:</strong> チューブは造影剤注入装置に接続され、自動で注入されます。</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="note">
+        <strong>Practical tips:</strong> show the patient the IV site, explain you will secure the tubing, and reassure them you will not disconnect the IV unless necessary.
+      </div>
+    </section>
+
+    <hr />
+
+    <section class="card" aria-labelledby="sensation">
+      <h3 id="sensation">Sensation During Injection — 注入時に感じやすい感覚</h3>
+
+      <div class="row">
+        <div class="col">
+          <span class="label">What to tell the patient — 患者への伝え方</span>
+          <p class="lang">
+            <strong>English:</strong>
+            When the contrast is injected, you may feel a warm or hot flushing sensation that spreads through your body for a few seconds. Some people notice a metallic taste in the mouth, brief nausea, or a mild pressure or discomfort at the injection site.
+          </p>
+          <p class="lang jp" style="display:none">
+            <strong>日本語:</strong>
+            造影剤注入時に、数秒間体全体が温かくなる、熱感やほてりを感じることがあります。口の中が金属のような味に感じる、軽い吐き気、注入部位の圧迫感や違和感を感じる方もいます。
+          </p>
+
+          <div class="sensation-table" aria-hidden="false">
+            <div class="sensation">
+              <strong>Common / よくある感覚</strong>
+              <div class="note">Warmth; metallic taste; brief flushing.</div>
+            </div>
+            <div class="sensation">
+              <strong>Less common / 稀にある感覚</strong>
+              <div class="note">Nausea; mild dizziness; brief discomfort at IV site.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr />
+
+    <section class="card" aria-labelledby="abnormalities">
+      <h3 id="abnormalities">If You Feel Anything Unusual — 異常を感じたら</h3>
+
+      <div class="row">
+        <div class="col">
+          <span class="label">Clear instruction — 明確な依頼</span>
+          <p class="lang">
+            <strong>English:</strong>
+            If you feel severe shortness of breath, chest pain, severe itching, swelling, or any other worrying symptom, please tell me or press the call button immediately. We will stop the injection and get help right away.
+          </p>
+          <p class="lang jp" style="display:none">
+            <strong>日本語:</strong>
+            強い息苦しさ、胸の痛み、激しいかゆみ、腫れ、その他強い不安を感じた場合は、すぐに私に伝えるかコールボタンを押してください。注入を中止し、すぐに対応します。
+          </p>
+
+          <div class="note">
+            <span class="alert">Important:</span> emphasize immediate reporting and that staff are monitoring during the scan.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr />
+
+    <section class="card" aria-labelledby="stay-still">
+      <h3 id="stay-still">Request to Remain Still During the Scan — 検査中の動作について</h3>
+
+      <div class="row">
+        <div class="col">
+          <span class="label">Short, firm request — 短く明確に</span>
+          <p class="lang">
+            <strong>English:</strong>
+            During the scan, please try to remain completely still and follow breath-hold instructions when we ask. Movement can blur the images and may require repeating the scan.
+          </p>
+          <p class="lang jp" style="display:none">
+            <strong>日本語:</strong>
+            検査中はできるだけ動かず、呼吸停止の指示に従ってください。動くと画像がぶれて再撮影が必要になることがあります。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <hr />
+
+    <section class="card" aria-labelledby="closing">
+      <h3 id="closing">Closing Phrases and Confirmation — 最後の確認と締めの言葉</h3>
+
+      <div class="row">
+        <div class="col">
+          <span class="label">Confirm understanding — 理解の確認</span>
+          <p class="lang">
+            <strong>English:</strong>
+            Do you have any questions? If you understand, I will proceed to connect the tubing and start the scan when ready.
+          </p>
+          <p class="lang jp" style="display:none">
+            <strong>日本語:</strong>
+            ご不明な点はありますか？問題なければチューブを接続し、準備ができ次第検査を始めます。
+          </p>
+
+          <div class="audio-row">
+            <div class="audio-placeholder" data-audio="closing_en.mp3">Audio: English (not yet added)</div>
+            <div class="audio-placeholder jp" style="display:none" data-audio="closing_jp.mp3">音声: 日本語（未追加）</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="card">
+        <strong>For staff use — スタッフ向けメモ</strong>
+        <ul>
+          <li>Use plain, calm language; speak slowly and face the patient.</li>
+          <li>Confirm IV patency before connecting tubing.</li>
+          <li>Document any pre-existing allergies or prior contrast reactions.</li>
+          <li>Keep the call button and monitoring visible to the patient.</li>
+        </ul>
+      </div>
+      <div style="text-align:center;color:var(--muted);font-size:0.85rem">
+        Template created for in-room use on mobile devices; audio files can be added later to the data-audio attributes.
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Toggle Japanese visibility
+    const toggleBtn = document.getElementById('toggleJP');
+    toggleBtn.addEventListener('click', () => {
+      const jpElems = document.querySelectorAll('.jp');
+      const isHidden = jpElems.length && jpElems[0].style.display === 'none';
+      jpElems.forEach(el => el.style.display = isHidden ? '' : 'none');
+      toggleBtn.textContent = isHidden ? '日本語表示 オン' : '日本語表示 切替';
+    });
+
+    // Print button
+    document.getElementById('printBtn').addEventListener('click', () => window.print());
+
+    // Audio placeholders: future integration point
+    // Each .audio-placeholder has data-audio attribute with filename to be wired to an <audio> element later.
+    // This script intentionally does not attempt to load audio so the page works without audio files.
+  </script>
+</body>
+</html>
